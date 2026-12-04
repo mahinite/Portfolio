@@ -10,7 +10,6 @@ interface HeroSectionProps {
 
 const PHRASES = [
   'software with AI',
-  'AI agents',
   'useful tools',
   'thoughtful products',
 ];
