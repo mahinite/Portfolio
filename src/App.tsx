@@ -61,7 +61,7 @@ export default function App() {
     if (activeModal !== 'none' || isLoreOpen) {
       document.body.style.overflow = 'hidden';
     } else {
-      document.body.style.overflow = 'auto';
+      document.body.style.overflow = '';
     }
   }, [activeModal, isLoreOpen]);
 

@@ -3,6 +3,7 @@ import { LiveWatchCard } from './LiveWatchCard';
 import { PROJECTS, TECH_MARQUEE_ITEMS } from '../data/portfolioData';
 import { ProjectItem } from '../types/portfolio';
 import { useQuality } from '../hooks/useQuality';
+import ScrollFloat from './ScrollFloat';
 
 interface BentoGridProps {
   onOpenAbout: () => void;
@@ -25,9 +26,25 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         <div className="md:col-span-7 rounded-2xl border border-white/[0.08] bg-[#0d131f]/90 p-6 sm:p-8 flex flex-col justify-between shadow-lg hover:border-white/15 transition-all duration-300">
           <div>
             <div className="flex items-center justify-between mb-6">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              <ScrollFloat
+                effect="float"
+                splitBy="chars"
+                direction="up"
+                order="start"
+                fromColor="currentColor"
+                animationDuration={0.9}
+                ease="sine.inOut"
+                scrollStart="top bottom-=4%"
+                scrollEnd="top 55%"
+                stagger={0.03}
+                distance={70}
+                stretch={1.6}
+                smoothing={0.3}
+                containerClassName="my-0 pb-1"
+                textClassName="text-2xl sm:text-3xl font-bold text-white tracking-tight text-left leading-snug"
+              >
                 Projects
-              </h2>
+              </ScrollFloat>
               <span className="font-mono text-xs text-slate-500">
                 Selected Works
               </span>

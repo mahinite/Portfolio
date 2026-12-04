@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { ArrowUpRight, Copy, Check, Instagram, Facebook } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import ScrollFloat from './ScrollFloat';
 
 interface SayHiFooterProps {
   onShowToast: (msg: string) => void;
@@ -242,14 +243,28 @@ export const SayHiFooter: React.FC<SayHiFooterProps> = ({ onShowToast }) => {
 
       {/* Row 3: Iconic "Say hi." Giant Statement Display Component (In place of heyclicky) */}
       <div className="pt-6 select-none">
-        <h2
-          className="text-7xl sm:text-9xl md:text-[11rem] font-black tracking-tight text-white cursor-default select-none transition-all leading-none"
-          style={{
+        <ScrollFloat
+          effect="float"
+          splitBy="chars"
+          direction="up"
+          order="start"
+          fromColor="currentColor"
+          animationDuration={0.9}
+          ease="sine.inOut"
+          scrollStart="top bottom"
+          scrollEnd="bottom bottom-=8%"
+          stagger={0.03}
+          distance={70}
+          stretch={1.6}
+          smoothing={0.3}
+          containerClassName="my-0 pb-5 pr-4"
+          textClassName="text-7xl sm:text-9xl md:text-[11rem] font-black tracking-tight text-white cursor-default select-none leading-[1.1] text-left"
+          textStyle={{
             textShadow: '6px 8px 0px #ef4444, 8px 10px 0px rgba(0,0,0,0.4)',
           }}
         >
           Say hi.
-        </h2>
+        </ScrollFloat>
       </div>
 
       {/* Row 4: Sub-Footer Copyright Bar */}
