@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahinite.pages.dev/sitemap.xml
+Sitemap: https://mahinite.xyz/sitemap.xml
