@@ -1,40 +1,90 @@
-# Portfolio
+<p align="center">
+  <a href="https://mahinite.xyz/">
+    <img src="public/og-preview.png" alt="Salam, I'm Mahin — Arifeen Siddiquei Mahin's portfolio" width="100%">
+  </a>
+</p>
 
-My personal portfolio: who I am, my life so far, the things I build, and where I'm headed. It's meant to be a living record I can look back on, so it's built to be easy to update.
+<p align="center">
+  <strong>Personal portfolio of Arifeen Siddiquei Mahin</strong>
+  <br>
+  Student &amp; software builder · Dhaka, Bangladesh
+</p>
 
-<!-- Add a screenshot once you have one: ![Portfolio preview](public/preview.png) -->
+<p align="center">
+  <a href="https://mahinite.xyz/">Live portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="#selected-works">Selected works</a> &nbsp;·&nbsp;
+  <a href="#the-stack">The stack</a> &nbsp;·&nbsp;
+  <a href="#run-locally">Run locally</a> &nbsp;·&nbsp;
+  <a href="https://mahinite.xyz/#contact">Contact</a>
+</p>
 
-**Live site:** _add your deployed URL here_
+---
 
-## What's inside
+## About
 
-- **About me**: the story, the lore, the goals
-- **Projects**: things I've built.
-- **Interactive touches**: animated backgrounds, hover effects and smooth page transitions
+A living portfolio for my projects, interests, and journey in software development. The site brings together a dark, grid-inspired visual language, an interactive project gallery, and a little motion throughout the experience.
 
-## Tech stack
+The typography pairs **Plus Jakarta Sans** with italic **Instrument Serif** and **JetBrains Mono**. Deep navy surfaces, slate text, and small red accents carry through the interface.
 
-- [React 19](https://react.dev) with [TypeScript](https://www.typescriptlang.org)
-- [Vite](https://vite.dev) for dev server and builds
-- [Tailwind CSS v4](https://tailwindcss.com)
-- [Motion](https://motion.dev) for animation, [OGL](https://github.com/oframe/ogl) for WebGL effects
-- [Lucide](https://lucide.dev) icons
-- [Bun](https://bun.sh) as the package manager (see `bun.lock`)
+## Selected works
 
+| Project | What it does |
+| --- | --- |
+| [SoundMesh](https://github.com/farazkayan/SoundMesh) | Turns nearby phones into one synchronized speaker. |
+| [TAWT](https://tawt.pages.dev/) | A task-aware work timer. |
+| [Shelf](https://github.com/Mahinite/Shelf) | A room-based study notes and sharing app for classmates. |
 
-## Project structure
+Explore the project details on the [live portfolio](https://mahinite.xyz/).
 
+## The stack
+
+| Layer | Tools |
+| --- | --- |
+| Interface | React, TypeScript, Tailwind CSS |
+| Build | Vite, Bun |
+| Motion | Motion, GSAP |
+| Graphics | OGL, MicroSlats |
+| Icons | Lucide |
+| Hosting | Cloudflare Pages |
+
+## Run locally
+
+Install [Bun](https://bun.sh/), then clone the repository and start the development server.
+
+```sh
+git clone https://github.com/mahinite/Portfolio.git
+cd Portfolio
+bun install
+bun run dev
 ```
-├── src/          # app source (components, pages, styles)
-├── lib/          # shared helpers
-├── public/       # static assets
-├── index.html    # entry HTML
-└── vite.config.ts
+
+Open the local URL printed by Vite. The development script defaults to port `3000`.
+
+### Useful commands
+
+```sh
+bun run lint      # Type-check the project
+bun run build     # Create the production build
+bun run preview   # Preview the production build
 ```
 
-## Deployment
-Deployed using cloudflare pages.
+## Project layout
 
-## License
+```text
+src/
+  components/   Interface, project views, and visual effects
+  types/        Shared portfolio types
+  App.tsx       Page composition and navigation
+  index.css     Theme, typography, and motion styles
+public/         Static images and social preview artwork
+```
 
-Released under the [MIT License](LICENSE).
+## Connect
+
+Find me on [GitHub](https://github.com/Mahinite) or visit the [portfolio](https://mahinite.xyz/) for more ways to connect.
+
+---
+
+<p align="center">
+  <sub>Built by Mahin · <a href="LICENSE">MIT License</a></sub>
+</p>
