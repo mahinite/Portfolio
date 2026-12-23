@@ -15,7 +15,7 @@
   <a href="#selected-works">Selected works</a> &nbsp;·&nbsp;
   <a href="#the-stack">The stack</a> &nbsp;·&nbsp;
   <a href="#run-locally">Run locally</a> &nbsp;·&nbsp;
-  <a href="https://mahinite.xyz/#contact">Contact</a>
+  <a href="https://mahinite.xyz/#contact-section">Contact</a>
 </p>
 
 ---
